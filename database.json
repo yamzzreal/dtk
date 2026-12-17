@@ -1,0 +1,2336 @@
+{
+  "users": {
+    "8920279824": {
+      "id": "8920279824",
+      "name": "BIJI",
+      "tier": "ADMIN",
+      "deteksi": 8727,
+      "today": 8727,
+      "joinedAt": "2026-12-01T21:45:42.658Z"
+    },
+    "8752248620": {
+      "id": "8752248620",
+      "name": "whenn ya rcv",
+      "tier": "ADMIN",
+      "deteksi": 793,
+      "today": 793,
+      "joinedAt": "2026-12-02T03:40:40.524Z",
+      "lastDetectDate": "2026-12-02",
+      "detectToday": 5,
+      "expiredAt": null
+    },
+    "9264081364": {
+      "name": "Yamzz",
+      "tier": "ADMIN",
+      "deteksi": 65,
+      "today": 65,
+      "joinedAt": "2026-12-02T09:05:29.042Z",
+      "expiredAt": null,
+      "lastDetectDate": "2026-12-05",
+      "detectToday": 5
+    },
+    "6955779547": {
+      "id": "6955779547",
+      "name": "NEXA DIGITAL",
+      "tier": "FREE",
+      "deteksi": 2,
+      "today": 2,
+      "joinedAt": "2026-12-06T23:50:16.642Z",
+      "lastDetectDate": "2026-12-16",
+      "detectToday": 1
+    },
+    "6469713564": {
+      "id": "6469713564",
+      "name": "kkkkkkkkk",
+      "tier": "FREE",
+      "deteksi": 0,
+      "today": 0,
+      "joinedAt": "2026-12-08T13:01:05.685Z"
+    }
+  },
+  "stats": {
+    "total_user": 6,
+    "total_deteksi": 14330,
+    "free": 4,
+    "premium": 1,
+    "super": 0,
+    "revenue": 10000,
+    "trx": 1
+  },
+  "config": {
+    "notification_group_ids": [
+      -1003989307050,
+      -1003998838879
+    ],
+    "verification_group_id": null,
+    "verification_group_ids": [
+      -1003989307050,
+      -1003998838879
+    ],
+    "verification_links": [
+      "https://t.me/+qjoDdXiwhcozNzY9",
+      "https://t.me/+6D0xJQm4K11mYTk1"
+    ],
+    "verification_link": null,
+    "proxies": [
+      {
+        "id": "1794128740801",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cd",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740802",
+        "host": "niceproxy.io",
+        "port": "17521",
+        "user": "nineipao756x_BKbc-country-ML",
+        "pass": "hDwly2Oe0UAl",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740803",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.af",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740804",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ag",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740805",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ai",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740806",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.al",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740807",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.am",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740808",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ao",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740810",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ar",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740812",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.at",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740813",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.au",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740814",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.aw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740816",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.az",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740817",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ba",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740818",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bb",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740819",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bd",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740820",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.be",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740821",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bf",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740822",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740823",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bh",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740824",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bi",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740827",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740828",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740829",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bo",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740830",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bq",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740831",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.br",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740832",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bs",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740833",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740835",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740836",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.by",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740837",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.bz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740838",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ca",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740840",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cd",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740842",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740843",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ch",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740844",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ci",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740846",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cl",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740847",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740848",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cn",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740849",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.co",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740850",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740851",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cu",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740852",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cv",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740853",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740855",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cy",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740856",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.cz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740857",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.de",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740858",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.dj",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740859",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.dk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740860",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.dm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740861",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.do",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740862",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.dz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740863",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ec",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740864",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ee",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740865",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.eg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740868",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.es",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740869",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.et",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740870",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.fi",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740871",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.fj",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740875",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.fr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740876",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ga",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740877",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gb",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740878",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gd",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740879",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ge",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740880",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gf",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740881",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740882",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gh",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740883",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gi",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740885",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740886",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 20
+      },
+      {
+        "id": "1794128740887",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gp",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740888",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gq",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740889",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740891",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740892",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gu",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740894",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.gy",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740895",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.hk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740897",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.hn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740898",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.hr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740899",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ht",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740900",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.hu",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740901",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.id",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740902",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ie",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740903",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.il",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740904",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.im",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740905",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.in",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740906",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.io",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740907",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.iq",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740908",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ir",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740909",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.is",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740910",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.it",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740911",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.je",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740912",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.jm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740913",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.jo",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740914",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.jp",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740915",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ke",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740916",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740917",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kh",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740918",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ki",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740919",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.km",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740920",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740921",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kp",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740922",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740923",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740924",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ky",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740925",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.kz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740926",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.la",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740927",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lb",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740928",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740929",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.li",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740930",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740931",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740932",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ls",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740933",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740934",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lu",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740935",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.lv",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740936",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ly",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 20
+      },
+      {
+        "id": "1794128740937",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ma",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740938",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740939",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.md",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740940",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.me",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740941",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mf",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740942",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mg",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740943",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mh",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740944",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740945",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ml",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740946",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740947",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740948",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mo",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740949",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mp",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740950",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mq",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740951",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740952",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ms",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740953",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740954",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mu",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740955",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mv",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740956",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740957",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mx",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740958",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.my",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740959",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.mz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740960",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.na",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740961",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740962",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ne",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 15
+      },
+      {
+        "id": "1794128740963",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nf",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740964",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ng",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740965",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ni",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740966",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nl",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740967",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.no",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740968",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.np",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740969",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nr",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740970",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nu",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740971",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.nz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740972",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.om",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740973",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pa",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740974",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pe",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740975",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pf",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740976",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740977",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ph",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740978",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740979",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pl",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740980",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740981",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pn",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740982",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740983",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ps",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740984",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740985",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.pw",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740986",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.py",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740987",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.qa",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740988",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.re",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740989",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ro",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740990",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.rs",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740991",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ru",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740992",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.rw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740993",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sa",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740994",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sb",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128740995",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740996",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sd",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740997",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.se",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128740998",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128740999",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sh",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741000",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.si",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741001",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sj",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741002",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sk",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741003",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sl",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741004",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741005",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741006",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.so",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741007",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741008",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ss",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741009",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.st",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741010",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sv",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741011",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sx",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741012",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sy",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741013",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.sz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741014",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741015",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.td",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741016",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tf",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741017",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741018",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.th",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741019",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tj",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741020",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tk",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741021",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tl",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741022",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741023",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741024",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.to",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741025",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tr",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741026",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741027",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tv",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741028",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741029",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.tz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741030",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ua",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741031",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ug",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741032",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.um",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741033",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.us",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741034",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.uy",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741035",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.uz",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741036",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.va",
+        "pass": "6f64aea8a158c57d",
+        "status": "offline",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741037",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.vc",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741038",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ve",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741039",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.vg",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741040",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.vi",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 10
+      },
+      {
+        "id": "1794128741041",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.vn",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741045",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.ye",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z"
+      },
+      {
+        "id": "1794128741046",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.yt",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741047",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.za",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741048",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.zm",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      },
+      {
+        "id": "1794128741049",
+        "host": "gw.dataimpulse.com",
+        "port": "823",
+        "user": "d676037e3735eb6fec1e__cr.zw",
+        "pass": "6f64aea8a158c57d",
+        "status": "online",
+        "addedAt": "2026-11-29T01:00:08.147Z",
+        "used_kb": 5
+      }
+    ],
+    "default_proxy_id": null,
+    "welcome_enabled": false,
+    "email_senders": [],
+    "email_recipients": [],
+    "email_app_passwords": [],
+    "email_sender_last_used": {},
+    "email_templates": [
+      {
+        "name": "Metode 1",
+        "body": "Yth. Tim Dukungan,\n\nSaya ingin mengajukan peninjauan untuk nomor WhatsApp {nomor}. Mohon informasikan proses resmi yang perlu saya ikuti.\n\nTerima kasih."
+      },
+      {
+        "name": "Metode 2",
+        "body": "Halo Tim Dukungan WhatsApp,\n\nMohon bantu tinjau status akun dengan nomor {nomor}. Jika diperlukan, saya bersedia memberikan informasi tambahan melalui kanal resmi.\n\nTerima kasih."
+      }
+    ],
+    "tiers": {
+      "FREE": {
+        "maxBatch": 5,
+        "cooldownSeconds": 0,
+        "prices": {}
+      },
+      "VIP": {
+        "maxBatch": 100,
+        "cooldownSeconds": 30,
+        "prices": {
+          "1": 5000,
+          "3": 10000,
+          "7": 20000,
+          "15": 35000,
+          "30": 50000
+        }
+      },
+      "VVIP": {
+        "maxBatch": 500,
+        "cooldownSeconds": 0,
+        "prices": {
+          "1": 8000,
+          "3": 15000,
+          "7": 30000,
+          "30": 80000
+        }
+      }
+    },
+    "freeDailyLimitEnabled": true,
+    "freeDailyLimit": 5,
+    "upgradeEnabled": true,
+    "payment_methods": [
+      {
+        "name": "DANA",
+        "detail": "0881024256129 A/N RYAN RAMADHAN",
+        "addedAt": "2026-12-02T12:01:44.498Z"
+      },
+      {
+        "name": "QRIS",
+        "detail": "YAMZZ MARKET",
+        "addedAt": "2026-12-02T12:02:02.751Z"
+      }
+    ],
+    "menu_banner_file_id": "AgACAgUAAxkBAAISP2sXD5MHZlNy8k1GlMtNyA57eV80AAKWF2sb9UK5VGyeKBcgge9zAQADAgADeAADPQQ",
+    "admin_ids": [
+      "9264081364"
+    ]
+  }
+}
